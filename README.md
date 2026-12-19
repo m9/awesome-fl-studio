@@ -32,6 +32,8 @@ See the `CONTRIBUTING.md` file for details on [quality standards](CONTRIBUTING.m
 
 ## Software and Tools
 
+- [PyFLP Community](https://github.com/ByteBakehouseInc/PyFLP) - Community-maintained Python parser for FL Studio project (.flp) and preset files, supporting FL Studio 2024–2026.
+
 ## Scripts
 - [🔗 Image-Line official "Scripting - Piano Roll" forum section](https://forum.image-line.com/viewforum.php?f=2008)
 
